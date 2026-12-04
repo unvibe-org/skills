@@ -34,6 +34,8 @@ first, for example with `allowed_domains` on WebSearch.
 - Mario Zechner, https://mariozechner.at/
 - Thorsten Ball, https://thorstenball.com/blog/
 - Martin Fowler, https://martinfowler.com/
+- Sebastian Raschka, https://sebastianraschka.com/, on how LLMs are built,
+  trained, and evaluated
 
 ### Excluded sources
 
