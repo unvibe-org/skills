@@ -136,7 +136,7 @@
     {
       "name": "high-signal-researcher",
       "description": "A Claude Code subagent that researches a question on the web using only high-signal sources: first-hand accounts by developers, Hacker News and Lobsters discussions, and primary documentation.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "unvibe",
         "email": "hello@unvibe.org"

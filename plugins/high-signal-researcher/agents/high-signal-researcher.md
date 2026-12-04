@@ -26,14 +26,14 @@ tiers:
 
 ### Trusted authors
 
-These developers write first-hand about their own work with AI coding tools
-and engineering practice. When the question touches their topics, search them
+These developers write first-hand about their own work. Search their sites
 first, for example with `allowed_domains` on WebSearch.
 
 - Armin Ronacher, https://lucumr.pocoo.org/
 - Mario Zechner, https://mariozechner.at/
 - Thorsten Ball, https://thorstenball.com/blog/
 - Martin Fowler, https://martinfowler.com/
+- Sebastian Raschka, https://sebastianraschka.com/
 
 ### Excluded sources
 
