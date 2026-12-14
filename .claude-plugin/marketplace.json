@@ -3,7 +3,7 @@
   "name": "unvibe-org",
   "owner": {
     "name": "unvibe",
-    "email": "hello@unvibe.org"
+    "email": "dominik@unvibe.org"
   },
   "metadata": {
     "description": "AI coding skills from unvibe",
@@ -16,7 +16,7 @@
       "version": "1.0.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/better-rust",
       "category": "languages",
@@ -32,7 +32,7 @@
       "version": "1.0.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/review-agents-md",
       "category": "workflow",
@@ -50,7 +50,7 @@
       "version": "1.0.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/better-skill-names",
       "category": "workflow",
@@ -67,7 +67,7 @@
       "version": "1.1.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/bootstrap-project",
       "category": "workflow",
@@ -85,7 +85,7 @@
       "version": "1.0.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/vibe-check-agentic-engineering",
       "category": "workflow",
@@ -103,7 +103,7 @@
       "version": "1.0.0",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "keywords": [
         "implementation-plan",
@@ -120,7 +120,7 @@
       "version": "1.2.1",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/scion-like-git",
       "category": "workflow",
@@ -139,7 +139,7 @@
       "version": "1.0.1",
       "author": {
         "name": "unvibe",
-        "email": "hello@unvibe.org"
+        "email": "dominik@unvibe.org"
       },
       "source": "./plugins/high-signal-researcher",
       "category": "research",
